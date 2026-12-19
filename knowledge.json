@@ -1,0 +1,523 @@
+{
+  "university": {
+    "name": "Sigma University",
+    "status": "Recognized State Private University under Gujarat Private Universities Act, 2009",
+    "accreditations": [
+      "UGC Recognized (University Grants Commission)",
+      "AICTE Approved (All India Council for Technical Education)",
+      "PCI Approved (Pharmacy Council of India)",
+      "Gujarat State Approval"
+    ],
+    "campus": {
+      "size": "26+ Acre Lush Green Hi-Tech Campus",
+      "address": "Ajwa-Nimeta Road, At: Bakrol, Post: Waghodia, Vadodara - 390019, Gujarat, India",
+      "distance_from_station": "Approx 18 km from Vadodara Central Railway Station",
+      "visiting_hours": "Monday to Saturday, 9:00 AM to 5:00 PM"
+    },
+    "key_stats": {
+      "programs_count": "50+ Career-Focused Degree & Diploma Programs",
+      "labs_count": "100+ High-Tech Labs, AI Center & Workshops",
+      "highest_package": "₹18.5 LPA",
+      "average_package": "₹4.8 LPA",
+      "placement_rate": "88%",
+      "recruiting_partners": "250+ Corporates & MNCs",
+      "offers_generated": "1,250+ Job Offers",
+      "bus_fleet": "35+ GPS-Tracked University Buses",
+      "library_volumes": "65,000+ Physical Books & Digital E-Resource Hub"
+    }
+  },
+  "contacts": {
+    "campus_address": "Ajwa-Nimeta Road, At: Bakrol, Post: Waghodia, Vadodara - 390019, Gujarat",
+    "general_email": "info@sigmauniversity.ac.in",
+    "admission_email": "admission@sigmauniversity.ac.in",
+    "helpline_numbers": [
+      "(02668) 267000",
+      "+91 99099 76831",
+      "+91 99099 76832"
+    ],
+    "inquiry_hours": "Mon - Sat: 9:00 AM to 5:00 PM"
+  },
+  "admissions": {
+    "academic_year": "2026-27 (Admissions Currently Open)",
+    "application_process": [
+      "Step 1: Fill out the online Admission Enquiry Form on the website (or visit the campus admission desk).",
+      "Step 2: Receive an instant unique Application Number (e.g. SU-2026-XXXX).",
+      "Step 3: Academic counselors review eligibility, 10+2 / graduation marks, and entrance exam scores (GUJCET / JEE / CMAT if applicable).",
+      "Step 4: Seat reservation, document verification, and tuition fee installment payment.",
+      "Step 5: Enrollment confirmation and student ID generation."
+    ],
+    "counseling_bodies": {
+      "ACPC": "Admission Committee for Professional Courses (for B.Tech, B.Pharm, MBA, MCA)",
+      "ACPDC": "Admission Committee for Professional Diploma Courses (for Polytechnic Diploma Engineering)",
+      "Physiotherapy_Committee": "Gujarat State Professional Physiotherapy Admission Committee (for BPT)",
+      "University_Merit": "Direct admission on university merit seats for BCA, BBA, B.Com, B.Sc, B.Des, etc."
+    },
+    "scholarships": [
+      {
+        "name": "MYSY (Mukhyamantri Yuva Swavalamban Yojana)",
+        "benefit": "Government tuition fee assistance up to 50% for eligible Gujarat students with 80+ percentile in 10+2 and family income below ₹6 LPA."
+      },
+      {
+        "name": "Digital Gujarat Post-Matric Scholarships",
+        "benefit": "100% or partial tuition fee reimbursement for SC, ST, SEBC, OBC, and EWS students as per Gujarat government norms."
+      },
+      {
+        "name": "Sigma University Merit Scholarships",
+        "benefit": "Special tuition fee waivers for board toppers, high scorers in JEE/GUJCET, and state/national level sports achievers."
+      }
+    ]
+  },
+  "programs": [
+    {
+      "id": 1,
+      "code": "BTECH-CSE",
+      "name": "B.Tech Computer Science & Engineering",
+      "category": "Engineering",
+      "department": "Faculty of Engineering & Technology",
+      "level": "Undergraduate",
+      "duration": "4 Years (8 Semesters)",
+      "annual_fee": 120000,
+      "fee_display": "₹1,20,000 / year",
+      "eligibility": "10+2 with Physics, Mathematics & Chemistry/CS with min 45% (40% for reserved category) + GUJCET or JEE Main.",
+      "admission_process": "ACPC Centralized Counseling / University Merit Quota",
+      "description": "Comprehensive engineering degree covering Data Structures, Artificial Intelligence, Machine Learning, Cloud Computing, Cyber Security, Full-Stack Web Development, and IoT.",
+      "curriculum_highlights": "Object-Oriented Programming (Java/C++), Operating Systems, Cloud Architecture, AI & Neural Networks, Full Stack Development, Network Security.",
+      "career_roles": "Software Engineer, Cloud Architect, Full Stack Developer, Data Analyst, Systems Engineer",
+      "seats": 180,
+      "is_popular": 1
+    },
+    {
+      "id": 2,
+      "code": "BTECH-AIML",
+      "name": "B.Tech Artificial Intelligence & Machine Learning",
+      "category": "Engineering",
+      "department": "Faculty of Engineering & Technology",
+      "level": "Undergraduate",
+      "duration": "4 Years (8 Semesters)",
+      "annual_fee": 130000,
+      "fee_display": "₹1,30,000 / year",
+      "eligibility": "10+2 PCM min 50% + GUJCET / JEE Main score.",
+      "admission_process": "ACPC Centralized Counseling / University Merit Quota",
+      "description": "Specialized cutting-edge engineering curriculum covering Deep Learning, Natural Language Processing, Computer Vision, Robotics, and Generative AI systems.",
+      "curriculum_highlights": "Python & R, Linear Algebra, Machine Learning Algorithms, Deep Learning, NLP, Big Data Analytics, GPU Computing.",
+      "career_roles": "AI Engineer, ML Specialist, Data Scientist, Prompt Engineer, Automation Engineer",
+      "seats": 60,
+      "is_popular": 1
+    },
+    {
+      "id": 3,
+      "code": "BTECH-MECH",
+      "name": "B.Tech Mechanical Engineering",
+      "category": "Engineering",
+      "department": "Faculty of Engineering & Technology",
+      "level": "Undergraduate",
+      "duration": "4 Years (8 Semesters)",
+      "annual_fee": 110000,
+      "fee_display": "₹1,10,000 / year",
+      "eligibility": "10+2 PCM min 45% + GUJCET / JEE Main.",
+      "admission_process": "ACPC Counseling / University Merit Quota",
+      "description": "Core engineering focusing on CAD/CAM design, thermodynamics, robotics, manufacturing systems, and automotive engineering.",
+      "curriculum_highlights": "Thermodynamics, Fluid Mechanics, CAD/CAM Machining, Finite Element Analysis, Automobile Engineering.",
+      "career_roles": "Design Engineer, Production Engineer, Maintenance Engineer, Quality Control Engineer",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 4,
+      "code": "BTECH-CIVIL",
+      "name": "B.Tech Civil Engineering",
+      "category": "Engineering",
+      "department": "Faculty of Engineering & Technology",
+      "level": "Undergraduate",
+      "duration": "4 Years (8 Semesters)",
+      "annual_fee": 100000,
+      "fee_display": "₹1,00,000 / year",
+      "eligibility": "10+2 PCM min 45% + GUJCET / JEE Main.",
+      "admission_process": "ACPC Counseling / University Merit Quota",
+      "description": "Infrastructure engineering covering structural design, geotechnical engineering, surveying, and green smart construction.",
+      "curriculum_highlights": "Structural Analysis, Concrete Technology, Geotechnical Engineering, Transportation & Highway Planning.",
+      "career_roles": "Structural Engineer, Site Engineer, Project Manager, Urban Planner",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 5,
+      "code": "DIPL-ENG",
+      "name": "Diploma in Engineering (Polytechnic)",
+      "category": "Engineering",
+      "department": "Faculty of Engineering & Technology",
+      "level": "Diploma",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 70000,
+      "fee_display": "₹70,000 / year",
+      "eligibility": "Passed Class 10th (SSC) with Mathematics and Science min 35%.",
+      "admission_process": "ACPDC Centralized Admission / Direct College Merit",
+      "description": "Practical technical diploma with hands-on workshop training across Computer, Mechanical, Electrical, and Civil disciplines.",
+      "curriculum_highlights": "Engineering Workshop, Applied Mechanics, Basic Electrical & Electronics, CNC Machining.",
+      "career_roles": "Junior Engineer, Technical Supervisor, CAD Technician, Industrial Plant Technician",
+      "seats": 120,
+      "is_popular": 1
+    },
+    {
+      "id": 7,
+      "code": "BCA",
+      "name": "BCA (Bachelor of Computer Applications)",
+      "category": "Computer",
+      "department": "Faculty of Computer Applications & IT",
+      "level": "Undergraduate",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 80000,
+      "fee_display": "₹80,000 / year",
+      "eligibility": "10+2 in any stream (Science, Commerce, or Arts) with English as a compulsory subject.",
+      "admission_process": "Direct University Merit Admission",
+      "description": "Premier computer applications program teaching programming languages (Python, Java, C++), Web Development (HTML/CSS/JS, React, Node), Database Management (SQL/MongoDB), and Mobile App Development.",
+      "curriculum_highlights": "Python Programming, Java, Web Technologies, Database Management Systems, Software Engineering, Cloud Concepts.",
+      "career_roles": "Full Stack Developer, Software Programmer, Web Designer, Database Administrator, App Developer",
+      "seats": 120,
+      "is_popular": 1
+    },
+    {
+      "id": 8,
+      "code": "MCA",
+      "name": "MCA (Master of Computer Applications)",
+      "category": "Computer",
+      "department": "Faculty of Computer Applications & IT",
+      "level": "Postgraduate",
+      "duration": "2 Years (4 Semesters)",
+      "annual_fee": 100000,
+      "fee_display": "₹1,00,000 / year",
+      "eligibility": "BCA / B.Sc (CS/IT) / B.Com / B.A. with Mathematics at 10+2 level or Graduation with min 50% (45% for reserved category).",
+      "admission_process": "ACPC Counseling / University Merit",
+      "description": "Advanced postgraduate mastery in enterprise software architecture, full-stack microservices, cloud DevOps, and AI implementations.",
+      "curriculum_highlights": "Enterprise Java, MERN Stack Development, Machine Learning, Cloud Architecture & AWS, DevOps & Docker.",
+      "career_roles": "Senior Software Engineer, Team Lead, Solutions Architect, IT Consultant, Cloud Specialist",
+      "seats": 60,
+      "is_popular": 1
+    },
+    {
+      "id": 9,
+      "code": "BSC-CS",
+      "name": "B.Sc Computer Science / IT",
+      "category": "Computer",
+      "department": "Faculty of Computer Applications & IT",
+      "level": "Undergraduate",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 75000,
+      "fee_display": "₹75,000 / year",
+      "eligibility": "10+2 Science or Commerce with Mathematics / Statistics / Computer Studies.",
+      "admission_process": "Direct University Merit Admission",
+      "description": "Strong foundational computer science program focusing on algorithms, theoretical computation, networking, and systems programming.",
+      "curriculum_highlights": "Algorithms & Data Structures, Computer Networks, Linux Administration, Python for Data Science.",
+      "career_roles": "Programmer, Network Associate, Systems Administrator, Data Analyst",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 10,
+      "code": "BBA",
+      "name": "BBA (Bachelor of Business Administration)",
+      "category": "Management",
+      "department": "Faculty of Commerce & Management",
+      "level": "Undergraduate",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 75000,
+      "fee_display": "₹75,000 / year",
+      "eligibility": "10+2 in any stream (Commerce, Science, or Arts) with English.",
+      "admission_process": "Merit Based Admission",
+      "description": "Prepares future executives and entrepreneurs in Marketing, Financial Management, Human Resources, and Global Business Strategy.",
+      "curriculum_highlights": "Principles of Management, Financial Accounting, Digital Marketing, Human Resource Management, Business Analytics.",
+      "career_roles": "Business Development Executive, Marketing Specialist, HR Associate, Financial Analyst, Entrepreneur",
+      "seats": 90,
+      "is_popular": 1
+    },
+    {
+      "id": 11,
+      "code": "MBA",
+      "name": "MBA (Master of Business Administration)",
+      "category": "Management",
+      "department": "Faculty of Commerce & Management",
+      "level": "Postgraduate",
+      "duration": "2 Years (4 Semesters)",
+      "annual_fee": 150000,
+      "fee_display": "₹1,50,000 / year",
+      "eligibility": "Graduation in any discipline with min 50% (45% for reserved category) + CMAT or University Entrance.",
+      "admission_process": "ACPC Counseling / Direct Management Quota",
+      "description": "Flagship MBA program offering high-demand dual specializations in Marketing, Finance, HR, Supply Chain, and Business Analytics with industry live projects.",
+      "curriculum_highlights": "Strategic Management, Corporate Finance, Consumer Behavior, Business Analytics, International Trade, Leadership Labs.",
+      "career_roles": "Branch Manager, Product Manager, Investment Banking Associate, HR Business Partner, Management Consultant",
+      "seats": 120,
+      "is_popular": 1
+    },
+    {
+      "id": 12,
+      "code": "BCOM",
+      "name": "B.Com (Honours)",
+      "category": "Commerce",
+      "department": "Faculty of Commerce & Management",
+      "level": "Undergraduate",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 60000,
+      "fee_display": "₹60,000 / year",
+      "eligibility": "10+2 Commerce or Science with min 45%.",
+      "admission_process": "Merit Based Direct Admission",
+      "description": "In-depth understanding of corporate taxation, GST compliance, financial auditing, modern banking, and corporate law.",
+      "curriculum_highlights": "Financial Accounting, Corporate Law, Direct & Indirect Tax, Auditing, Cost Management.",
+      "career_roles": "Corporate Accountant, Tax Consultant, Audit Assistant, Banking Executive",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 14,
+      "code": "BPHARM",
+      "name": "B.Pharm (Bachelor of Pharmacy)",
+      "category": "Health",
+      "department": "Faculty of Pharmacy",
+      "level": "Undergraduate",
+      "duration": "4 Years (8 Semesters)",
+      "annual_fee": 110000,
+      "fee_display": "₹1,10,000 / year",
+      "eligibility": "10+2 with Physics & Chemistry as compulsory + Mathematics or Biology with min 45% (40% for reserved category) + GUJCET.",
+      "admission_process": "ACPC Counseling / University Quota (PCI Approved)",
+      "description": "PCI approved comprehensive degree in Pharmacology, Pharmaceutical Chemistry, Pharmacognosy, and Clinical Drug Formulation.",
+      "curriculum_highlights": "Pharmaceutics, Pharmaceutical Organic Chemistry, Pharmacology, Hospital Pharmacy, Drug Regulatory Affairs, Clinical Trials.",
+      "career_roles": "Registered Pharmacist, Drug Safety Officer, Quality Control Specialist, Clinical Research Associate, Formulation Scientist",
+      "seats": 100,
+      "is_popular": 1
+    },
+    {
+      "id": 15,
+      "code": "DPHARM",
+      "name": "D.Pharm (Diploma in Pharmacy)",
+      "category": "Health",
+      "department": "Faculty of Pharmacy",
+      "level": "Diploma",
+      "duration": "2 Years",
+      "annual_fee": 70000,
+      "fee_display": "₹70,000 / year",
+      "eligibility": "10+2 with Physics, Chemistry & Biology or Mathematics.",
+      "admission_process": "ACPC Counseling / University Merit",
+      "description": "Foundation pharmacy program preparing students for community retail pharmacy, hospital dispensary management, and pharmaceutical drug dispensing.",
+      "curriculum_highlights": "Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Biochemistry, Health Education.",
+      "career_roles": "Licensed Community Pharmacist, Hospital Dispensary Pharmacist, Medical Representative",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 16,
+      "code": "BPT",
+      "name": "BPT (Bachelor of Physiotherapy)",
+      "category": "Health",
+      "department": "Faculty of Physiotherapy & Healthcare",
+      "level": "Undergraduate",
+      "duration": "4.5 Years (Includes 6 Months Compulsory Clinical Internship)",
+      "annual_fee": 90000,
+      "fee_display": "₹90,000 / year",
+      "eligibility": "10+2 with Physics, Chemistry & Biology (PCB) with min 45% (40% for reserved category).",
+      "admission_process": "Gujarat State Professional Physiotherapy Admission Committee / Merit Quota",
+      "description": "Clinical rehabilitation program with extensive hands-on hospital bedside training, sports physiotherapy, pediatric rehab, and neuro-physiotherapy.",
+      "curriculum_highlights": "Human Anatomy & Physiology, Biomechanics, Exercise Therapy, Electrotherapy, Orthopedic Physiotherapy, Neurological Rehabilitation.",
+      "career_roles": "Consultant Physiotherapist, Sports Rehab Specialist, Hospital Clinical Therapist, Private Clinic Director",
+      "seats": 50,
+      "is_popular": 1
+    },
+    {
+      "id": 17,
+      "code": "BSC-CHEM",
+      "name": "B.Sc Chemistry",
+      "category": "Science",
+      "department": "Faculty of Science & Research",
+      "level": "Undergraduate",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 65000,
+      "fee_display": "₹65,000 / year",
+      "eligibility": "10+2 Science with Chemistry min 45%.",
+      "admission_process": "Direct Merit Based",
+      "description": "Practical laboratory chemistry covering Organic synthesis, Inorganic compounds, and Analytical instrumentation.",
+      "curriculum_highlights": "Organic Chemistry, Inorganic Reactions, Physical Chemistry, Analytical Methods, Spectroscopy.",
+      "career_roles": "Analytical Chemist, QC/QA Analyst, Lab Executive, Chemical Plant Officer",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 18,
+      "code": "BSC-BIOTECH",
+      "name": "B.Sc Biotechnology",
+      "category": "Science",
+      "department": "Faculty of Science & Research",
+      "level": "Undergraduate",
+      "duration": "3 Years (6 Semesters)",
+      "annual_fee": 65000,
+      "fee_display": "₹65,000 / year",
+      "eligibility": "10+2 Science with Biology / Mathematics min 45%.",
+      "admission_process": "Direct Merit Based",
+      "description": "Modern biological sciences exploring genetic engineering, molecular biology, immunology, and fermentation tech.",
+      "curriculum_highlights": "Molecular Biology, Genetic Engineering, Immunology, Plant & Animal Tissue Culture.",
+      "career_roles": "Biotechnologist, Research Associate, Quality Analyst, Microbiologist",
+      "seats": 60,
+      "is_popular": 0
+    },
+    {
+      "id": 20,
+      "code": "BDES",
+      "name": "B.Des (Bachelor of Design)",
+      "category": "Design",
+      "department": "Faculty of Design & Fine Arts",
+      "level": "Undergraduate",
+      "duration": "4 Years (8 Semesters)",
+      "annual_fee": 100000,
+      "fee_display": "₹1,00,000 / year",
+      "eligibility": "10+2 any stream min 45% + Creative Portfolio / Aptitude evaluation.",
+      "admission_process": "Creative Portfolio Review & Interview",
+      "description": "Product design, UI/UX, graphic communications, and interior spatial design with industry studio projects.",
+      "curriculum_highlights": "Design Thinking, Sketching & Visualization, UI/UX Prototyping, Materials & Processes, Digital Media.",
+      "career_roles": "UI/UX Designer, Product Designer, Graphic Artist, Creative Art Director",
+      "seats": 40,
+      "is_popular": 1
+    }
+  ],
+  "hostel": {
+    "title": "On-Campus Student Residences (Boys & Girls Blocks)",
+    "description": "Separate secure hostel blocks for boys and girls with 24x7 security, CCTV surveillance, and resident warden.",
+    "room_types_and_fees": [
+      {
+        "type": "Non-AC 3 Sharing",
+        "fee": "₹65,000 / year"
+      },
+      {
+        "type": "Non-AC 2 Sharing",
+        "fee": "₹75,000 / year"
+      },
+      {
+        "type": "AC 2 Sharing",
+        "fee": "₹95,000 / year"
+      }
+    ],
+    "mess_and_food": "Includes 4 daily nutritious pure-vegetarian meals (Breakfast, Lunch, Evening Tea & Snacks, Dinner) prepared under strict hygiene standards.",
+    "amenities": [
+      "High-speed Wi-Fi in all hostel rooms",
+      "RO drinking water purifiers and solar water heating",
+      "Gymnasium, table tennis, and indoor recreational rooms",
+      "Laundry facilities and housekeeping",
+      "24/7 first aid and medical emergency support"
+    ],
+    "rules": "Curfew time is strictly 9:00 PM. Visitors allowed only in designated visiting areas. Anti-ragging policy strictly enforced with zero tolerance."
+  },
+  "transport": {
+    "title": "University Bus Transportation Network",
+    "fleet": "35+ GPS-tracked college buses",
+    "fee_range": "₹18,000 to ₹26,000 annually depending on route and distance",
+    "coverage": "Covers all key parts of Vadodara city, Waghodia, Halol, Godhra, and Anand",
+    "routes": [
+      {
+        "route_no": "R-01",
+        "area": "Vadodara Central Railway Station - Sayajigunj - Fatehgunj - Campus",
+        "departure": "7:45 AM"
+      },
+      {
+        "route_no": "R-02",
+        "area": "Manjalpur - Makarpura - Tarsali - Waghodia Crossing - Campus",
+        "departure": "7:50 AM"
+      },
+      {
+        "route_no": "R-03",
+        "area": "Alkapuri - Akota - Gotri - Subhanpura - Campus",
+        "departure": "7:40 AM"
+      },
+      {
+        "route_no": "R-04",
+        "area": "Karelibaug - Amit Nagar - VIP Road - Ajwa Road - Campus",
+        "departure": "8:00 AM"
+      },
+      {
+        "route_no": "R-05",
+        "area": "Halol Bus Station - Jarod - Campus",
+        "departure": "7:30 AM"
+      },
+      {
+        "route_no": "R-06",
+        "area": "Godhra - Kalol - Campus",
+        "departure": "7:15 AM"
+      }
+    ],
+    "safety": "Speed governors, live GPS tracking, and experienced verified drivers on every vehicle."
+  },
+  "placements": {
+    "track_record": "88% campus placement rate",
+    "highest_package": "₹18.5 LPA",
+    "average_package": "₹4.8 LPA",
+    "recruiters_count": "250+ Corporate Partners",
+    "offers_generated": "1,250+ Offers",
+    "top_recruiters": [
+      "Tata Consultancy Services (TCS)",
+      "Larsen & Toubro (L&T)",
+      "Infosys",
+      "Reliance Industries",
+      "Sun Pharma",
+      "Adani Group",
+      "Alembic Pharmaceuticals",
+      "Wipro",
+      "Byju's",
+      "Capgemini",
+      "Polycab India",
+      "MG Motor",
+      "Apollo Tyres",
+      "Tata Motors",
+      "HCL Technologies"
+    ],
+    "training": "Dedicated Training & Placement Cell offering aptitude coaching, technical mock interviews, soft skills development, and resume building from 3rd year onwards."
+  },
+  "facilities": {
+    "library": {
+      "name": "Central Knowledge Resource Centre",
+      "holdings": "Over 65,000+ books, reference volumes, and subscription to IEEE, Springer, and DELNET digital libraries.",
+      "digital_hub": "100+ computer terminals for digital journal browsing and research.",
+      "timings": "8:00 AM to 8:00 PM on all academic days."
+    },
+    "laboratories": {
+      "name": "High-Tech Labs & AI Research Centre",
+      "highlights": [
+        "NVIDIA GPU Deep Learning Workstation Lab for AI/ML and Computer Vision",
+        "Advanced CNC Machining and CAD/CAM Centre",
+        "Pharmaceutical Formulation and Drug Analysis Labs (PCI Approved)",
+        "Microbiology Biosafety Level-2 Lab",
+        "1 Gbps Leased Line Cisco Campus Network"
+      ]
+    },
+    "sports": {
+      "name": "Sports Complex & Athletic Grounds",
+      "facilities": [
+        "Full-size turf cricket and football ground",
+        "Floodlit basketball and volleyball courts",
+        "Indoor badminton courts and table tennis halls",
+        "Modern fitness gym with certified trainers",
+        "Annual Inter-College Sports Carnival (Sigma Olympiad)"
+      ]
+    },
+    "healthcare": {
+      "name": "Campus Healthcare & Physiotherapy OPD Clinic",
+      "services": [
+        "Free primary medical consultation for students and staff",
+        "On-campus Physiotherapy OPD offering rehabilitation therapies",
+        "24/7 dedicated campus ambulance for emergencies",
+        "Tie-ups with leading multi-specialty hospitals in Vadodara"
+      ]
+    },
+    "cafeteria": {
+      "name": "Campus Food Court & Cafeteria",
+      "details": "Spacious hygienic cafeteria serving freshly prepared multi-cuisine snacks, wholesome vegetarian meals, and beverages at subsidized student prices. Open 8:00 AM to 7:00 PM."
+    },
+    "events": {
+      "name": "Cultural & Technical Festivals",
+      "festivals": [
+        "InnovateX National TechFest with 36-hour Hackathon & Robo-Wars",
+        "Spandan Annual Cultural Festival with celebrity musical night",
+        "Annual Sports Olympiad",
+        "Startup Pitch Days and Industry Expert Workshops"
+      ]
+    },
+    "international_students": {
+      "name": "International Students Welfare Cell",
+      "support": "Personalized academic mentoring, safe hostel accommodation with dietary options, English bridge classes, and visa / FRO registration facilitation."
+    }
+  }
+}

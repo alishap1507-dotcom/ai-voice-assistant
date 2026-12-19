@@ -1,0 +1,1037 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sigma University | Recognized State Private University | AI Voice Assistant</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Gujarati:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.0/build/css/intlTelInput.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="features.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="topbar-left">
+        <span class="live-dot"></span>
+        <strong>Admissions 2026-27 Open</strong>
+        <span class="sep">|</span>
+        <span class="ugc-tag">UGC Recognized • AICTE & PCI Approved</span>
+    </div>
+
+    <div class="toplinks">
+        <button class="toplink-btn" id="checkStatusTopBtn"><i class="fa-solid fa-magnifying-glass"></i> Check Application Status</button>
+        <span>|</span>
+        <a href="#contact" class="toplink-link">Campus Helpline</a>
+        <span>|</span>
+        <a href="#admissions" class="toplink-link">Apply Online</a>
+    </div>
+</div>
+
+<!-- LIVE NEWS & ANNOUNCEMENTS TICKER -->
+<div class="news-ticker">
+    <div class="ticker-label"><i class="fa-solid fa-bullhorn"></i> NOTICES</div>
+    <div class="ticker-content" id="tickerContent">
+        <span>Admissions 2026-27 Open for B.Tech, BCA, MBA, Pharmacy, BPT • Merit Scholarships Available • UGC & AICTE Approved</span>
+    </div>
+</div>
+
+<!-- HEADER (Single Line Navbar, Vadodara Removed from Logo) -->
+<header class="header">
+    <div class="logo-wrap">
+        <img src="image1.jpg.jpeg" alt="Sigma University Logo" class="header-logo">
+    </div>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#fees">Fee Structure</a>
+        <a href="#campus">Campus Life</a>
+        <a href="#placements">Placements</a>
+        <a href="#international">International</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-cta">
+        <a class="apply-btn" href="#admissions">Apply Now</a>
+    </div>
+</header>
+
+
+<main>
+
+<!-- ========================================================================
+     ADMISSION ENQUIRY POPUP (Skippable, shown on first visit)
+     ======================================================================== -->
+<div id="admissionPopupOverlay" class="adm-popup-overlay" aria-hidden="true">
+    <div class="adm-popup-box" role="dialog" aria-labelledby="popupTitle">
+        <button class="adm-popup-close" id="admissionPopupClose" aria-label="Close popup">&#x2715;</button>
+        <div class="adm-popup-header">
+            <span class="adm-popup-eyebrow">ADMISSIONS 2026-27 OPEN</span>
+            <h2 id="popupTitle">Admission Enquiry 2026-27</h2>
+            <p>Fill in your details and our counsellors will reach out to you.</p>
+        </div>
+        <form id="popupEnquiryForm" class="adm-popup-form" novalidate>
+            <div class="adm-form-row">
+                <div class="adm-form-group">
+                    <label for="popupName">Full Name *</label>
+                    <input type="text" id="popupName" placeholder="Your full name" required>
+                    <small class="adm-error" id="popupNameErr"></small>
+                </div>
+                <div class="adm-form-group">
+                    <label for="popupMobile">Mobile Number *</label>
+                    <input type="tel" id="popupMobile" placeholder="10-digit mobile" required maxlength="10">
+                    <small class="adm-error" id="popupMobileErr"></small>
+                </div>
+            </div>
+            <div class="adm-form-row">
+                <div class="adm-form-group">
+                    <label for="popupEmail">Email Address *</label>
+                    <input type="email" id="popupEmail" placeholder="yourname@email.com" required>
+                    <small class="adm-error" id="popupEmailErr"></small>
+                </div>
+                <div class="adm-form-group">
+                    <label for="popupCity">City *</label>
+                    <input type="text" id="popupCity" placeholder="Your city" required>
+                    <small class="adm-error" id="popupCityErr"></small>
+                </div>
+            </div>
+            <div class="adm-form-group">
+                <label for="popupCourse">Course Interested In *</label>
+                <select id="popupCourse" required>
+                    <option value="">-- Select Course --</option>
+                    <option>B.Tech (CSE / AIML / Mechanical / Civil)</option>
+                    <option>BCA (Bachelor of Computer Applications)</option>
+                    <option>MCA (Master of Computer Applications)</option>
+                    <option>BBA (Bachelor of Business Administration)</option>
+                    <option>MBA (Master of Business Administration)</option>
+                    <option>B.Com (Honours)</option>
+                    <option>B.Pharm (Bachelor of Pharmacy)</option>
+                    <option>D.Pharm (Diploma in Pharmacy)</option>
+                    <option>BPT (Bachelor of Physiotherapy)</option>
+                    <option>B.Des (Bachelor of Design)</option>
+                    <option>B.Sc (CS / Chemistry / Biotechnology)</option>
+                    <option>Diploma in Engineering (Polytechnic)</option>
+                    <option>PhD (Doctoral Program)</option>
+                    <option>Other / Not Sure Yet</option>
+                </select>
+                <small class="adm-error" id="popupCourseErr"></small>
+            </div>
+            <div id="popupSubmitMsg" class="adm-submit-msg" style="display:none;"></div>
+            <button type="submit" class="adm-submit-btn" id="popupSubmitBtn">
+                <i class="fa-solid fa-paper-plane"></i> Submit Enquiry
+            </button>
+        </form>
+        <p class="adm-popup-skip">Not now? <button class="adm-skip-link" id="popupSkipBtn">Skip &amp; browse website</button></p>
+    </div>
+</div>
+
+<!-- ========================================================================
+     GATED SECTION WRAPPER (hidden until form submitted)
+     ======================================================================== -->
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">
+            🎓 A PLACE TO LEARN • LEAD • GROW
+        </span>
+
+        <h1>
+            Shape Your Future<br>
+            <span>At Sigma University</span>
+        </h1>
+
+        <p>
+            Experience world-class education on our 26+ acre vibrant campus in Vadodara.
+            Explore 50+ career-focused programs in Engineering, Computer Applications, Management, Pharmacy, Science & Healthcare.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#academics" class="primary">
+                <i class="fa-solid fa-graduation-cap"></i> Explore Programs
+            </a>
+
+            <a href="#admissions" class="secondary">
+                <i class="fa-solid fa-file-pen"></i> Admission Guidance
+            </a>
+
+            <button class="hero-status-btn" id="heroStatusBtn">
+                <i class="fa-solid fa-id-card"></i> Check Status
+            </button>
+        </div>
+
+        <div class="hero-points">
+            <span>✓ UGC & AICTE Approved</span>
+            <span>✓ ₹18.5 LPA Highest Package</span>
+            <span>✓ 35+ Bus Routes</span>
+            <span>✓ On-Campus AC Hostels</span>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <img src="image2.jpg.jpeg" alt="Sigma University Campus" class="hero-campus-img">
+
+        <div class="floating-card">
+            <b>2026-27 Admissions Open</b>
+            <span>Direct Merit & ACPC Counseling</span>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- GATED ENQUIRY FORM (shown before gate opens) -->
+<div id="gatedEnquirySection" class="gated-enquiry-section">
+    <div class="gated-enquiry-inner">
+        <div class="gated-enquiry-head">
+            <span>ADMISSIONS 2026-27 OPEN</span>
+            <h2>Admission Enquiry 2026-27</h2>
+            <p>Fill in your details to explore all programs, fees, campus life, placements, and more.</p>
+        </div>
+        <div id="gateLockedMsg" class="gate-locked-msg" style="display:none;">
+            <i class="fa-solid fa-lock"></i> Please fill the enquiry form to continue.
+        </div>
+        <form id="gatedEnquiryForm" class="adm-popup-form gated-form" novalidate>
+            <div class="adm-form-row">
+                <div class="adm-form-group">
+                    <label for="gateName">Full Name *</label>
+                    <input type="text" id="gateName" placeholder="Your full name" required>
+                    <small class="adm-error" id="gateNameErr"></small>
+                </div>
+                <div class="adm-form-group">
+                    <label for="gateMobile">Mobile Number *</label>
+                    <input type="tel" id="gateMobile" placeholder="10-digit mobile" required maxlength="10">
+                    <small class="adm-error" id="gateMobileErr"></small>
+                </div>
+            </div>
+            <div class="adm-form-row">
+                <div class="adm-form-group">
+                    <label for="gateEmail">Email Address *</label>
+                    <input type="email" id="gateEmail" placeholder="yourname@email.com" required>
+                    <small class="adm-error" id="gateEmailErr"></small>
+                </div>
+                <div class="adm-form-group">
+                    <label for="gateCity">City *</label>
+                    <input type="text" id="gateCity" placeholder="Your city" required>
+                    <small class="adm-error" id="gateCityErr"></small>
+                </div>
+            </div>
+            <div class="adm-form-group">
+                <label for="gateCourse">Course Interested In *</label>
+                <select id="gateCourse" required>
+                    <option value="">-- Select Course --</option>
+                    <option>B.Tech (CSE / AIML / Mechanical / Civil)</option>
+                    <option>BCA (Bachelor of Computer Applications)</option>
+                    <option>MCA (Master of Computer Applications)</option>
+                    <option>BBA (Bachelor of Business Administration)</option>
+                    <option>MBA (Master of Business Administration)</option>
+                    <option>B.Com (Honours)</option>
+                    <option>B.Pharm (Bachelor of Pharmacy)</option>
+                    <option>D.Pharm (Diploma in Pharmacy)</option>
+                    <option>BPT (Bachelor of Physiotherapy)</option>
+                    <option>B.Des (Bachelor of Design)</option>
+                    <option>B.Sc (CS / Chemistry / Biotechnology)</option>
+                    <option>Diploma in Engineering (Polytechnic)</option>
+                    <option>PhD (Doctoral Program)</option>
+                    <option>Other / Not Sure Yet</option>
+                </select>
+                <small class="adm-error" id="gateCourseErr"></small>
+            </div>
+            <div id="gateSubmitMsg" class="adm-submit-msg" style="display:none;"></div>
+            <button type="submit" class="adm-submit-btn" id="gateSubmitBtn">
+                <i class="fa-solid fa-paper-plane"></i> Submit &amp; Explore Website
+            </button>
+        </form>
+    </div>
+</div>
+<div id="gatedSiteContent" style="display:none;">
+<!-- STATS -->
+<section class="stats">
+    <div>
+        <b>50+</b>
+        <span>UG, PG & Doctoral Programs</span>
+    </div>
+
+    <div>
+        <b>100+</b>
+        <span>High-Tech Labs & Workshops</span>
+    </div>
+
+    <div>
+        <b>₹18.5 LPA</b>
+        <span>Highest Placement Package</span>
+    </div>
+
+    <div>
+        <b>88%</b>
+        <span>Campus Placement Rate</span>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="section-head">
+        <span>ABOUT UNIVERSITY</span>
+        <h2>Learn Today. Lead Tomorrow.</h2>
+        <p>
+            Sigma University provides experiential learning, industry immersion,
+            modern research facilities, and holistic student growth on Ajwa-Nimeta Road, Waghodia, Vadodara.
+        </p>
+    </div>
+
+    <div class="about-grid">
+        <div class="about-image">
+            <img src="image3.jpg.jpeg" alt="Sigma University Emblem" class="about-img">
+        </div>
+
+        <div class="about-text">
+            <h3>Education Beyond Classrooms</h3>
+            <p>
+                Our pedagogy integrates modern smart classrooms, specialized laboratories, robotics innovation,
+                international exchange opportunities, sports tournaments, and rigorous career placement training.
+            </p>
+
+            <div class="mini-grid">
+                <div>
+                    <b>01</b>
+                    <span>26+ Acre Green Campus</span>
+                </div>
+                <div>
+                    <b>02</b>
+                    <span>250+ Recruiting Partners</span>
+                </div>
+                <div>
+                    <b>03</b>
+                    <span>PCI & AICTE Accreditations</span>
+                </div>
+                <div>
+                    <b>04</b>
+                    <span>Multilingual AI Support</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ACADEMICS � EXPLORE BY ADMISSION LEVEL (3 Cards: UG / PG / PhD) -->
+<section class="section light" id="academics">
+    <div class="section-head">
+        <span>ACADEMICS &amp; PROGRAMS</span>
+        <h2>Explore Degree Programs</h2>
+        <p>
+            Choose your admission level and explore all career-focused programs with fees, eligibility, and placement details.
+        </p>
+    </div>
+
+    <!-- 3 Level Cards -->
+    <div class="level-cards-grid" id="levelCardsGrid">
+
+        <!-- UG Card -->
+        <div class="level-card ug-card" data-level="ug">
+            <div class="level-card-badge">UG</div>
+            <div class="level-card-body">
+                <h3>UG Admission 2026-27</h3>
+                <p class="level-card-programs">B.Tech, BCA, BBA, B.Com, BPT, B.Pharm, B.Des, B.Sc &amp; more</p>
+                <ul class="level-card-highlights">
+                    <li><i class="fa-solid fa-circle-check"></i> 10+2 Qualified Students</li>
+                    <li><i class="fa-solid fa-circle-check"></i> ACPC / Merit Quota Available</li>
+                    <li><i class="fa-solid fa-circle-check"></i> MYSY &amp; Merit Scholarships</li>
+                </ul>
+            </div>
+            <button class="level-card-btn" onclick="showProgramLevel('ug')">
+                View UG Programs <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <!-- PG Card -->
+        <div class="level-card pg-card" data-level="pg">
+            <div class="level-card-badge">PG</div>
+            <div class="level-card-body">
+                <h3>PG Admission 2026-27</h3>
+                <p class="level-card-programs">MBA, MCA, M.Tech, M.Sc, MPT &amp; more</p>
+                <ul class="level-card-highlights">
+                    <li><i class="fa-solid fa-circle-check"></i> Graduation Qualified</li>
+                    <li><i class="fa-solid fa-circle-check"></i> ACPC / CMAT / University Quota</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Industry Specializations</li>
+                </ul>
+            </div>
+            <button class="level-card-btn" onclick="showProgramLevel('pg')">
+                View PG Programs <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <!-- PhD Card -->
+        <div class="level-card phd-card" data-level="phd">
+            <div class="level-card-badge">PhD</div>
+            <div class="level-card-body">
+                <h3>PhD Admission 2026-27</h3>
+                <p class="level-card-programs">Engineering, Management, Pharmacy, Science, Computer Applications &amp; Humanities</p>
+                <ul class="level-card-highlights">
+                    <li><i class="fa-solid fa-circle-check"></i> PG Degree (55%+) Required</li>
+                    <li><i class="fa-solid fa-circle-check"></i> UGC NET / GATE / University Entrance</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Research Fellowship Available</li>
+                </ul>
+            </div>
+            <button class="level-card-btn" onclick="showProgramLevel('phd')">
+                View PhD Programs <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Program List Panel (shown on card click, hidden by default) -->
+    <div class="programs-list-panel" id="programsListPanel" style="display:none;">
+        <div class="programs-list-header">
+            <button class="back-to-levels-btn" onclick="backToLevelCards()">
+                <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+            <h3 id="programsListTitle">Programs</h3>
+        </div>
+        <div class="programs-list-grid" id="programsListGrid">
+            <!-- Dynamically populated -->
+        </div>
+    </div>
+</section>
+
+
+<!-- FEES -->
+<section class="section fee-section" id="fees">
+    <div class="section-head">
+        <span>TRANSPARENT ADMISSIONS</span>
+        <h2>Annual Fee Structure</h2>
+        <p>
+            Detailed program-wise annual tuition fees, course durations, and eligibility guidelines.
+        </p>
+    </div>
+
+    <div class="fee-panel" id="feePanel" role="button" tabindex="0">
+        <div class="fee-icon">₹</div>
+        <div class="fee-content">
+            <h3>Complete University Fee Structure</h3>
+            <p>
+                Click to view government-approved fee slabs for all undergraduate, diploma, and postgraduate programs with merit scholarship provisions.
+            </p>
+        </div>
+        <button type="button" id="feeToggleBtn" class="fee-panel-toggle-btn">
+            <span id="feeToggleBtnText">View Fees</span>
+        </button>
+    </div>
+</section>
+
+
+<!-- CAMPUS LIFE (Clickable Cards with Complete Information) -->
+<section class="section" id="campus">
+    <div class="section-head">
+        <span>CAMPUS FACILITIES</span>
+        <h2>Experience Campus Life</h2>
+        <p>
+            Click any facility card below to view authentic details, room charges, bus routes, or laboratory specifications.
+        </p>
+    </div>
+
+    <div class="feature-grid">
+        <article class="feature clickable-feature" data-facility="Hostel">
+            <div class="icon">🏠</div>
+            <h3>On-Campus Hostels</h3>
+            <p>Separate AC/Non-AC residences for boys and girls with 4-time vegetarian mess food, Wi-Fi, and 24/7 security.</p>
+            <span class="feature-link">View Hostel Details & Fees →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Transport">
+            <div class="icon">🚌</div>
+            <h3>Transportation Network</h3>
+            <p>35+ GPS-tracked buses connecting Vadodara Railway Station, Alkapuri, Manjalpur, Halol, Godhra, and Anand.</p>
+            <span class="feature-link">View Bus Routes & Timings →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Library">
+            <div class="icon">📚</div>
+            <h3>Central Library & E-Hub</h3>
+            <p>Over 65,000+ volumes, IEEE & DELNET digital journal subscriptions, and 100+ computer terminal hub.</p>
+            <span class="feature-link">Explore Library Holdings →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Labs">
+            <div class="icon">🔬</div>
+            <h3>High-Tech Labs & AI Centre</h3>
+            <p>NVIDIA GPU deep learning workstation lab, CNC machining centre, advanced pharmacy & microbiology labs.</p>
+            <span class="feature-link">Explore Laboratories →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Sports">
+            <div class="icon">⚽</div>
+            <h3>Sports Complex & Gym</h3>
+            <p>Full-size cricket turf ground, floodlit basketball/volleyball courts, indoor badminton, and fitness gym.</p>
+            <span class="feature-link">View Sports Amenities →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Medical">
+            <div class="icon">🏥</div>
+            <h3>Healthcare & OPD Clinic</h3>
+            <p>On-campus Physiotherapy OPD clinic, resident doctors, 24/7 ambulance, and regular health checkups.</p>
+            <span class="feature-link">View Healthcare Services →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Cafeteria">
+            <div class="icon">☕</div>
+            <h3>Food Court & Cafeteria</h3>
+            <p>Multi-cuisine food court serving hygienic snacks, fresh juices, and beverages for students and faculty.</p>
+            <span class="feature-link">View Cafeteria Details →</span>
+        </article>
+
+        <article class="feature clickable-feature" data-facility="Events">
+            <div class="icon">🎉</div>
+            <h3>Cultural & Tech Fests</h3>
+            <p>National symposiums like InnovateX TechFest, Hackathons, and the grand Spandan Cultural Youth Festival.</p>
+            <span class="feature-link">View Annual Events →</span>
+        </article>
+    </div>
+</section>
+
+
+<!-- PLACEMENTS SECTION -->
+<section class="section light" id="placements">
+    <div class="section-head">
+        <span>CAREER EXCELLENCE</span>
+        <h2>Placements & Industry Partnerships</h2>
+        <p>
+            Our dedicated Training & Placement Cell bridges academic excellence with top multinational recruiters.
+        </p>
+    </div>
+
+    <div class="placement-stats-row">
+        <div class="p-stat-card">
+            <span class="p-num" id="pkgHighest">₹18.5 LPA</span>
+            <span class="p-lbl">Highest Package</span>
+        </div>
+        <div class="p-stat-card">
+            <span class="p-num" id="pkgAvg">₹4.8 LPA</span>
+            <span class="p-lbl">Average Package</span>
+        </div>
+        <div class="p-stat-card">
+            <span class="p-num">250+</span>
+            <span class="p-lbl">Corporate Recruiters</span>
+        </div>
+        <div class="p-stat-card">
+            <span class="p-num">1250+</span>
+            <span class="p-lbl">Offers Generated</span>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- GOOGLE MAP SECTION -->
+<section class="section map-section" id="map-section">
+    <div class="section-head">
+        <span>SMART CAMPUS</span>
+        <h2>Find Us on the Map</h2>
+        <p>
+            Located on Ajwa-Nimeta Road, Waghodia, Vadodara (Gujarat) - 26+ Acres lush green campus.
+        </p>
+    </div>
+
+    <div class="gmap-wrapper">
+        <!-- Google Maps Embed – Sigma University, Vadodara -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.7024408975826!2d73.26372507528755!3d22.321707141733185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fcff67fc62d35%3A0xdde28b87bdda7e78!2sSigma%20University!5e0!3m2!1sen!2sin!4v1715000000000!5m2!1sen!2sin"
+            width="100%"
+            height="340"
+            style="border:0; border-radius:12px 12px 0 0; display:block;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Sigma University Location Map">
+        </iframe>
+
+        <!-- Map Card – VGU style -->
+        <div class="gmap-card">
+            <div class="gmap-card-info">
+                <div class="gmap-pin-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                    <strong>Sigma University</strong>
+                    <span>Ajwa-Nimeta Road, At: Bakrol, Waghodia, Vadodara – 390019, Gujarat</span>
+                </div>
+            </div>
+            <div class="gmap-card-actions">
+                <a
+                    href="https://maps.google.com/?q=Sigma+University+Vadodara+Gujarat"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="gmap-btn primary-map-btn"
+                >
+                    <i class="fa-solid fa-map-location-dot"></i> Open in Maps
+                </a>
+                <a
+                    href="https://www.google.com/maps/dir/?api=1&destination=Sigma+University+Vadodara+Gujarat"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="gmap-btn secondary-map-btn"
+                >
+                    <i class="fa-solid fa-diamond-turn-right"></i> Directions
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- INTERNATIONAL -->
+<section class="section light" id="international">
+    <div class="international">
+        <div>
+            <span>GLOBAL PERSPECTIVE</span>
+            <h2>International Students</h2>
+            <p>
+                Sigma University welcomes global scholars from diverse nations, providing personalized academic mentoring, hostel accommodation, and visa facilitation.
+            </p>
+
+            <div class="check-list">
+                <span>✓ Dedicated International Student Welfare Cell</span>
+                <span>✓ On-Campus Safe Hostels with Dietary Options</span>
+                <span>✓ Visa Endorsement & FRO Registration Guidance</span>
+                <span>✓ English Language Bridge & Cultural Assimilation</span>
+            </div>
+        </div>
+
+        <div class="globe">🌐</div>
+    </div>
+</section>
+
+
+<!-- ADMISSION FORM -->
+<section class="section admission" id="admissions">
+    <div class="section-head">
+        <span>ONLINE REGISTRATION</span>
+        <h2>Admission Enquiry 2026-27</h2>
+        <p>
+            Submit your enquiry below. Our counsellors will review your details, confirm merit eligibility, and issue your Application Number.
+        </p>
+    </div>
+
+    <form id="admissionForm" novalidate>
+        <div>
+            <label for="fullName">Full Name *</label>
+            <input
+                id="fullName"
+                type="text"
+                required
+                placeholder="Enter student full name"
+            >
+            <small class="error" id="nameError"></small>
+        </div>
+
+        <div>
+            <label for="email">Email Address *</label>
+            <input
+                id="email"
+                type="email"
+                required
+                placeholder="e.g. yourname@gmail.com"
+            >
+            <small class="error" id="emailError"></small>
+        </div>
+
+        <div>
+            <label for="phone">Phone / WhatsApp Number *</label>
+            <input
+                id="phone"
+                required
+                type="tel"
+                placeholder="10-digit mobile number"
+            >
+            <small class="error" id="phoneError"></small>
+        </div>
+
+        <div>
+            <label for="programSelect">Select Program *</label>
+            <select id="programSelect" required>
+                <option value="">-- Choose Your Course --</option>
+            </select>
+            <small class="error" id="programError"></small>
+        </div>
+
+        <div>
+            <label for="qualification">Last Completed Qualification</label>
+            <select id="qualification">
+                <option value="12th Science (PCM/PCB)">12th Science (PCM/PCB)</option>
+                <option value="12th Commerce">12th Commerce</option>
+                <option value="12th Arts">12th Arts</option>
+                <option value="Diploma in Engineering">Diploma in Engineering</option>
+                <option value="Graduation (BCA/B.Sc/B.Tech/B.Com)">Graduation (BCA/B.Sc/B.Tech/B.Com)</option>
+                <option value="10th (SSC)">10th (SSC)</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="percentage">Approx Percentage / CGPA</label>
+            <input
+                id="percentage"
+                type="number"
+                step="0.1"
+                min="35"
+                max="100"
+                placeholder="e.g. 78.5"
+            >
+        </div>
+
+        <div class="full">
+            <label for="message">Message / Questions for Counsellor</label>
+            <textarea
+                id="message"
+                placeholder="Ask about hostel, bus transport, fees, ACPC admission, scholarships..."
+            ></textarea>
+        </div>
+
+        <button class="primary full" type="submit" id="submitEnquiryBtn">
+            <i class="fa-solid fa-paper-plane"></i> Submit Admission Enquiry
+        </button>
+    </form>
+</section>
+
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <div>
+        <span>GET IN TOUCH</span>
+        <h2>Connect With Sigma University</h2>
+        <p>
+            Admissions • Student Support • Campus Visits • Transport Desk
+        </p>
+        <p style="color:#94a3b8; font-size:13px; margin-top:10px;">
+            <i class="fa-solid fa-clock" style="color:var(--accent-light);"></i>&nbsp; Office Hours: Mon–Sat, 9:00 AM – 5:00 PM
+        </p>
+    </div>
+
+    <div class="contact-cards">
+        <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+                <strong>Campus Address</strong>
+                <span>Ajwa-Nimeta Road, At: Bakrol, Waghodia, Vadodara - 390019, Gujarat<br>
+                (~18 km from Vadodara Central Railway Station)</span>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+                <strong>Email Helpdesk</strong>
+                <span>info@sigmauniversity.ac.in | admission@sigmauniversity.ac.in</span>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+                <strong>Admissions Helpline</strong>
+                <span>(02668) 267000 / +91 99099 76831 / +91 99099 76832</span>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <div>
+                <strong>Find Us</strong>
+                <a href="https://maps.google.com/?q=Sigma+University+Vadodara+Gujarat"
+                   target="_blank" rel="noopener"
+                   style="color:var(--accent-light); font-size:13px; text-decoration:none;">
+                    Open in Google Maps →
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div><!-- /gatedSiteContent -->
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="logo-wrap">
+        <img src="images/image4.png" alt="Sigma University Vadodara" class="footer-logo">
+    </div>
+
+    <p>
+        © 2026 Sigma University. Recognized State Private University under Gujarat Private Universities Act.
+    </p>
+
+    <div class="footer-links">
+        <button id="footerStatusBtn" class="link-btn">Check Application Status</button>
+        <span>•</span>
+        <a href="#fees">Fee Structure</a>
+        <span>•</span>
+        <a href="#contact">Campus Directory</a>
+    </div>
+</footer>
+
+
+<!-- ==========================================================================
+     MODALS SECTION (Interactive, Clickable Features)
+     ========================================================================== -->
+
+<!-- 1. PROGRAM DETAIL MODAL -->
+<div class="modal-overlay" id="programModal" aria-hidden="true">
+    <div class="custom-modal">
+        <button class="modal-close" id="programModalClose">×</button>
+        <span class="modal-eyebrow" id="pModalDept">DEPARTMENT</span>
+        <h2 id="pModalTitle">Program Name</h2>
+
+        <div class="p-tags-row">
+            <span class="tag-badge" id="pModalLevel">Level</span>
+            <span class="tag-badge" id="pModalDuration">Duration</span>
+            <span class="tag-badge fee-badge" id="pModalFee">Fee</span>
+            <span class="tag-badge seats-badge" id="pModalSeats">Seats</span>
+        </div>
+
+        <div class="modal-body-content">
+            <div class="info-block">
+                <h4><i class="fa-solid fa-circle-info"></i> Program Overview</h4>
+                <p id="pModalDesc"></p>
+            </div>
+
+            <div class="info-block">
+                <h4><i class="fa-solid fa-clipboard-check"></i> Eligibility Criteria</h4>
+                <p id="pModalEligibility"></p>
+            </div>
+
+            <div class="info-block">
+                <h4><i class="fa-solid fa-book-open"></i> Curriculum & Lab Modules</h4>
+                <p id="pModalCurriculum"></p>
+            </div>
+
+            <div class="info-block">
+                <h4><i class="fa-solid fa-briefcase"></i> Career Opportunities</h4>
+                <p id="pModalCareers"></p>
+            </div>
+        </div>
+
+        <div class="modal-footer-actions">
+            <button class="primary" id="pModalApplyBtn">
+                <i class="fa-solid fa-paper-plane"></i> Apply for This Program
+            </button>
+            <button class="secondary-btn" id="pModalAskAIBtn">
+                <i class="fa-solid fa-comments"></i> Ask AI Assistant About This
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- 2. FACILITY DETAIL MODAL (Hostel, Transport, Library, etc.) -->
+<div class="modal-overlay" id="facilityModal" aria-hidden="true">
+    <div class="custom-modal">
+        <button class="modal-close" id="facilityModalClose">×</button>
+        <span class="modal-eyebrow" id="facModalCategory">CAMPUS LIFE</span>
+        <h2 id="facModalTitle">Facility Title</h2>
+        <p class="modal-desc" id="facModalDesc"></p>
+
+        <div class="modal-body-content" id="facModalDynamic">
+            <!-- Dynamic data injected here -->
+        </div>
+
+        <div class="modal-footer-actions">
+            <button class="primary" id="facModalContactBtn">
+                <i class="fa-solid fa-phone"></i> Inquire with Campus Desk
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- 3. FEE TABLE MODAL -->
+<div class="modal-overlay" id="feeModal" aria-hidden="true">
+    <div class="fee-modal">
+        <button class="modal-close" id="feeClose">×</button>
+        <span>PROGRAM FEES 2026-27</span>
+        <h2>Annual Tuition Fee Structure</h2>
+        <p class="sub-text">All figures are annual tuition fees in INR. Government scholarships (MYSY, Digital Gujarat) apply.</p>
+
+        <!-- Modal Category Tabs -->
+        <div class="fee-modal-tabs" id="feeModalTabs">
+            <button type="button" class="fee-modal-tab active" data-tab="ug">UG</button>
+            <button type="button" class="fee-modal-tab" data-tab="pg">PG</button>
+            <button type="button" class="fee-modal-tab" data-tab="phd">PhD</button>
+        </div>
+
+        <div class="fee-table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Program</th>
+                        <th>Level</th>
+                        <th>Duration</th>
+                        <th>Annual Tuition Fee</th>
+                        <th>Admission Mode</th>
+                        <th>Seats</th>
+                    </tr>
+                </thead>
+                <tbody id="feeTableBody">
+                    <!-- Populated dynamically based on active tab -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- 4. APPLICATION STATUS MODAL -->
+<div class="modal-overlay" id="statusModal" aria-hidden="true">
+    <div class="custom-modal small-modal">
+        <button class="modal-close" id="statusModalClose">×</button>
+        <span class="modal-eyebrow">APPLICATION TRACKER</span>
+        <h2>Check Application Status</h2>
+        <p class="sub-text">Enter your unique Application Number (e.g. SU-2026-XXXX) or registered Phone Number.</p>
+
+        <div class="status-search-form">
+            <div class="input-with-icon">
+                <i class="fa-solid fa-id-card"></i>
+                <input id="statusInput" placeholder="Enter Application No. or Phone" required>
+            </div>
+            <button class="primary" id="searchStatusBtn">Check Status</button>
+        </div>
+
+        <div id="statusResultBox" class="status-result-card" style="display:none;"></div>
+    </div>
+</div>
+
+<!-- 5. ADMISSION SUBMISSION SUCCESS MODAL -->
+<div class="modal-overlay" id="admissionSuccessModal" aria-hidden="true">
+    <div class="custom-modal small-modal text-center">
+        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <h2>Enquiry Registered Successfully!</h2>
+        <p>Thank you for choosing Sigma University. Your enquiry has been recorded in our admission database.</p>
+
+        <div class="app-no-badge">
+            <span class="lbl">Your Application Number:</span>
+            <strong id="createdAppNo">SU-2026-0000</strong>
+        </div>
+
+        <p class="note-text">Our admission counsellor will contact you shortly on your provided phone number and email.</p>
+
+        <button class="primary" id="successModalCloseBtn">Close</button>
+    </div>
+</div>
+
+
+<!-- ==========================================================================
+     UNIFIED MOVEABLE AI WIDGET (Chatbox + AI Button move together)
+     ========================================================================== -->
+
+<div class="ai-widget-wrapper" id="aiWidget">
+    <!-- SIMPLE, MINIMALIST AI PANEL -->
+    <aside class="ai-panel" id="aiPanel" aria-hidden="true">
+        <!-- HEADER -->
+        <div class="ai-head" id="aiHeader">
+            <div class="ai-avatar">
+                <svg class="robot-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 8V4H8"></path>
+                    <rect width="16" height="12" x="4" y="8" rx="2"></rect>
+                    <path d="M2 14h2"></path>
+                    <path d="M20 14h2"></path>
+                    <path d="M15 13v2"></path>
+                    <path d="M9 13v2"></path>
+                </svg>
+            </div>
+
+            <div class="ai-title-wrap">
+                <b>Sigma AI Assistant</b>
+                <small>
+                    <span class="online-indicator"></span> Voice Enabled • 24/7 AI Assistant
+                </small>
+            </div>
+
+            <div class="ai-header-controls">
+                <button id="voiceToggleBtn" class="ai-header-btn" title="Mute voice (Voice is ON)" aria-label="Toggle Voice" type="button">
+                    <i class="fa-solid fa-volume-high"></i>
+                </button>
+                <button id="aiClose" title="Close AI Assistant" aria-label="Close Assistant">×</button>
+            </div>
+        </div>
+
+        <!-- CHAT MESSAGES STREAM -->
+        <div class="chat" id="chat">
+            <div class="msg bot-msg">
+                <div class="msg-text">
+                    Hello! 👋 I am your <strong>Sigma AI Assistant</strong>.
+                    <br><br>
+                    I can answer <strong>any question</strong> (general knowledge, studies, coding, math, advice, etc.) as well as detailed information about <strong>Sigma University</strong>:
+                    <br>• <strong>Programs & Fees</strong> (BCA, MCA, B.Tech, MBA, Pharmacy, BPT, etc.)
+                    <br>• <strong>Admissions 2026-27 & Scholarships</strong> (MYSY, Merit)
+                    <br>• <strong>Hostels, Mess Food & Vadodara Bus Routes</strong>
+                    <br>• <strong>Campus Placements (Highest ₹18.5 LPA)</strong>
+                    <br><br>
+                    <em>Feel free to ask any question about admissions, programs, fees, or facilities, or tap 🎙️ to speak!</em>
+                    <div class="chat-chips-wrap">
+                        <button type="button" class="chat-chip-btn" onclick="window.handleChatChipClick('Transportation Network')"><i class="fa-solid fa-bus"></i> Transportation</button>
+                        <button type="button" class="chat-chip-btn" onclick="window.handleChatChipClick('On-Campus Hostels')"><i class="fa-solid fa-hotel"></i> Hostels</button>
+                        <button type="button" class="chat-chip-btn" onclick="window.handleChatChipClick('Annual Fee Structure')"><i class="fa-solid fa-receipt"></i> Fee Structure</button>
+                        <button type="button" class="chat-chip-btn" onclick="window.handleChatChipClick('Placements & Industry Partnerships')"><i class="fa-solid fa-briefcase"></i> Placements</button>
+                    </div>
+                </div>
+                <button class="speak-msg-btn" title="Listen to message"><i class="fa-solid fa-volume-high"></i></button>
+            </div>
+        </div>
+
+        <!-- INPUT & VOICE CONTROLS -->
+        <div class="ai-input">
+            <button class="mic-btn" id="micBtn" title="Click to speak (Direct Voice Assistant)" type="button">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+
+            <input
+                type="text"
+                id="aiInput"
+                placeholder="Ask AI Assistant"
+                autocomplete="off"
+            />
+
+            <button class="send-btn" id="sendBtn" title="Send message" type="button" disabled>
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </div>
+
+        <!-- STOP VOICE ACTION BAR -->
+        <div class="ai-stop-voice-row" id="aiStopVoiceRow">
+            <button id="stopVoiceBtn" class="stop-voice-btn" title="Stop Voice" aria-label="Stop Voice" type="button">
+                <i class="fa-solid fa-circle-stop"></i>
+                <span>Stop Voice</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- AI LAUNCHER BUTTON -->
+    <button class="ai-launcher" id="aiLauncher" aria-label="Open AI Assistant" title="Click to chat with AI Assistant" type="button">
+        <span class="ai-icon">
+            <svg class="robot-svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 8V4H8"></path>
+                <rect width="16" height="12" x="4" y="8" rx="2"></rect>
+                <path d="M2 14h2"></path>
+                <path d="M20 14h2"></path>
+                <path d="M15 13v2"></path>
+                <path d="M9 13v2"></path>
+            </svg>
+        </span>
+        <span class="ai-label">
+            <span class="ai-live-dot"></span>
+            AI Assistant
+        </span>
+    </button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.0/build/js/intlTelInput.min.js"></script>
+<script src="knowledge.js"></script>
+<script src="features.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
